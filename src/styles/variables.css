@@ -1,0 +1,21 @@
+:root {
+  --color-primary: #6366f1;
+  --color-primary-light: #818cf8;
+  --color-secondary: #0ea5e9;
+  --color-background: #0b0f19;
+  --color-surface: #151b2b;
+  --color-surface-hover: #1e2740;
+  --color-border: rgba(148, 163, 184, 0.12);
+  --color-text: #f8fafc;
+  --color-text-muted: #94a3b8;
+  --color-accent-gradient: linear-gradient(135deg, #6366f1 0%, #0ea5e9 100%);
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-heading: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --shadow-glow: 0 0 40px rgba(99, 102, 241, 0.15);
+  --transition-micro: 180ms ease-out;
+  --transition-structural: 350ms ease-in-out;
+}

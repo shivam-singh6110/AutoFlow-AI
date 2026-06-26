@@ -1,0 +1,108 @@
+@keyframes loaderFadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulseGlow {
+  0%,
+  100% {
+    box-shadow: 0 0 20px rgba(99, 102, 241, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(99, 102, 241, 0.4);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.page-loader {
+  animation: loaderFadeOut 300ms ease-in-out 200ms forwards;
+}
+
+.page-enter {
+  animation: pageEnter 400ms ease-out forwards;
+}
+
+.hover-lift {
+  transition: transform var(--transition-micro), box-shadow var(--transition-micro);
+}
+
+.hover-lift:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-glow);
+}
+
+.btn-primary {
+  transition: background-color var(--transition-micro), transform var(--transition-micro),
+    box-shadow var(--transition-micro);
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 24px rgba(99, 102, 241, 0.35);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+.accordion-panel {
+  transition: max-height var(--transition-structural), opacity var(--transition-structural);
+}
+
+.bento-node {
+  transition: transform var(--transition-micro), box-shadow var(--transition-micro),
+    border-color var(--transition-micro);
+}
+
+.bento-node:hover,
+.bento-node.is-active {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-glow);
+  border-color: rgba(99, 102, 241, 0.4);
+}
+
+.reveal-on-scroll {
+  animation: fadeInUp 400ms ease-out both;
+}
+
+.gradient-text {
+  background: var(--color-accent-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
