@@ -4,8 +4,8 @@ Premium SaaS landing page for **AutoFlow AI** — an AI-driven data automation p
 
 ## Live Demo
 
-- **Live URL:** _Deploy to Vercel and paste your URL here_
-- **GitHub:** _Paste your public repository URL here_
+- **Live URL:** _https://autoflow-ai-taupe.vercel.app/_
+- **GitHub:** _https://github.com/shivam-singh6110/AutoFlow-AI.git_
 - **Demo Video:** _Paste your Google Drive link here (max 100MB)_
 
 ## Features (Phase 1 Compliance)
